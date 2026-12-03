@@ -1,5 +1,8 @@
 <Solution>
   <Folder Name="/doc/" />
-  <Folder Name="/src/" />
+  <Folder Name="/src/">
+    <Project Path="src/BlaisePascal.Abstraction_Marco_Gasperoni.Domain/BlaisePascal.Abstraction_Marco_Gasperoni.Domain.csproj" Id="a604ed1d-10eb-45db-bf82-572943bbd97c" />
+    <Project Path="src/BlaisePascal.Abstraction_Marco_Gasperoni.UIConsole/BlaisePascal.Abstraction_Marco_Gasperoni.UIConsole.csproj" Id="d7a66660-bbac-409c-b0c8-f750dca178d5" />
+  </Folder>
   <Folder Name="/test/" />
 </Solution>
